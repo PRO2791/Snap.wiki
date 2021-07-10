@@ -1,2 +1,2 @@
-With snap! can you make cool pictures. The Website from is https://snap.berkeley.edu
-Click on this website "Run Snap! now" and programming direct in your browser.
+With Snap! can you make cool pictures. The Website from Snap! is https://snap.berkeley.edu
+Click on this website "Run Snap! now" and programming directly in your browser.
